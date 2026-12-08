@@ -80,6 +80,32 @@ Stack ini dipelajari setelah dasar HTML, CSS, dan JavaScript sudah cukup kuat.
 5. Klik kanan `index.html`.
 6. Pilih **Open with Live Server** jika extension Live Server sudah dipasang.
 7. Jika belum punya Live Server, buka file `index.html` langsung dengan browser.
+
+## Cara membuat gerakan halaman seperti di video
+
+Gerakan halaman pada video dibuat dengan **scroll**.
+
+- Letakkan jari di bagian tengah layar.
+- Usap jari ke arah atas secara perlahan.
+- Halaman akan bergerak ke bawah.
+- Untuk kembali ke atas, usap jari ke arah bawah.
+- Untuk membuka notifikasi Android, letakkan jari di tepi paling atas layar lalu tarik ke bawah.
+
+Animasi teks pada bagian atas profil bukan karena halaman digerakkan. Animasi itu biasanya dibuat memakai gambar dari **readme-typing-svg**, seperti yang digunakan pada bagian paling atas README ini.
+
+## Cara memasang README ini di GitHub
+
+1. Buka GitHub dan masuk ke akunmu.
+2. Klik foto profil, lalu pilih **Your profile**.
+3. Buat repository baru dengan nama yang sama persis seperti username GitHub-mu.
+4. Jadikan repository tersebut **Public**.
+5. Centang pilihan **Add a README file**.
+6. Buka file `README.md`.
+7. Klik ikon pensil untuk mengedit.
+8. Hapus isi lama, lalu tempel isi README ini.
+9. Pastikan username yang digunakan adalah `KiyoraSolo`.
+10. Klik **Commit changes**.
+
 ## Project latihan
 
 | Project | Yang dipelajari |
