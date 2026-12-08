@@ -1,1 +1,74 @@
-# https-github.com-KiyoraSolo
+# Kiyzx Official
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Halo%2C+aku+Kiyzx+Official;Pemula+yang+sedang+belajar+coding;Membangun+project+sedikit+demi+sedikit" alt="Animasi teks Kiyzx Official" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=USERNAME_GITHUB_KAMU&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
+</p>
+
+## Tentang aku
+
+Halo, aku **Kiyzx Official**. Aku sedang belajar membuat website dan aplikasi dari dasar. Aku masih pemula, jadi aku fokus memahami satu konsep setiap kali belajar.
+
+- Belajar HTML, CSS, dan JavaScript
+- Membuat project kecil untuk latihan
+- Belajar Git dan GitHub
+- Terbuka untuk berbagi ilmu dan berdiskusi
+
+## Stack untuk pemula
+
+### Frontend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML CSS JavaScript" />
+</p>
+
+- **HTML** untuk membuat struktur halaman
+- **CSS** untuk mengatur warna, ukuran, dan layout
+- **JavaScript** untuk membuat halaman menjadi interaktif
+
+### Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,git,github" alt="VS Code Git GitHub" />
+</p>
+
+- **VS Code** untuk menulis kode
+- **Git** untuk menyimpan riwayat perubahan
+- **GitHub** untuk menyimpan dan membagikan project
+
+### Stack lanjutan
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,php,laravel,mysql" alt="React Node.js PHP Laravel MySQL" />
+</p>
+
+Stack ini dipelajari setelah dasar HTML, CSS, dan JavaScript sudah cukup kuat.
+
+## Cara menjalankan project HTML pertama
+
+1. Install [Visual Studio Code](https://code.visualstudio.com/).
+2. Buat folder baru dengan nama `belajar-web`.
+3. Buat file bernama `index.html`.
+4. Isi file tersebut dengan kode berikut:
+
+```html
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project Kiyzx Official</title>
+  </head>
+  <body>
+    <h1>Halo, aku Kiyzx Official</h1>
+    <p>Aku sedang belajar membuat website.</p>
+  </body>
+</html>
+```
+
+5. Klik kanan `index.html`.
+6. Pilih **Open with Live Server** jika extension Live Server sudah dipasang.
+7. Jika belum punya Live Server, buka file `index.html` langsung dengan browser.
